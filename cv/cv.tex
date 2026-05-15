@@ -1,0 +1,122 @@
+\documentclass[11pt,a4paper]{article}
+
+%% ============================================
+%% CV - Daoud Hechaïchi
+%% Style bleu/noir sobre
+%% ============================================
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{geometry}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{enumitem}
+%% --- MARGES ---
+\geometry{left=1.2cm, right=1.2cm, top=0.7cm, bottom=0.6cm}
+
+%% --- COULEURS ---
+\definecolor{bleu}{HTML}{003366}
+\definecolor{gris}{HTML}{555555}
+\definecolor{grisClair}{HTML}{888888}
+
+%% --- STYLE DES SECTIONS ---
+\titleformat{\section}{\large\bfseries\color{bleu}}{}{0em}{}[\color{bleu}\titlerule]
+\titlespacing{\section}{0pt}{4pt}{2pt}
+
+%% --- LIENS ---
+\hypersetup{
+    colorlinks=true,
+    linkcolor=bleu,
+    urlcolor=bleu,
+}
+
+%% --- COMMANDES PERSONNALISÉES ---
+\newcommand{\cvitem}[3]{%
+    \noindent\textbf{#1} \hfill \textcolor{grisClair}{\textit{#2}}\\
+    \textcolor{gris}{#3}\par\vspace{1.5pt}%
+}
+
+\newcommand{\cvitemshort}[2]{%
+    \noindent\textbf{#1} \hfill \textcolor{grisClair}{\textit{#2}}\par\vspace{1.5pt}%
+}
+
+%% --- SUPPRESSION NUMÉROS DE PAGE ---
+\pagestyle{empty}
+
+\begin{document}
+
+%% === EN-TÊTE ===
+\begin{center}
+    {\LARGE\bfseries\textcolor{bleu}{Daoud HECHAÏCHI}}\\[6pt]
+    {\small
+    daoudhe@icloud.com \quad|\quad
+    Lyon, France
+    }\\[3pt]
+    {\small \href{https://www.linkedin.com/in/daoud-he/}{linkedin.com/in/daoud-he} \quad|\quad \href{https://daoud-hechaichi-cv.vercel.app}{daoud-hechaichi-cv.vercel.app}}
+\end{center}
+
+\vspace{-2pt}
+
+%% === ACCROCHE ===
+\begin{center}
+\textit{Élève-ingénieur en double cursus CPE Lyon ETI + Licence 3 Mathématiques (Université Claude Bernard Lyon 1). Passionné par le traitement du signal, le machine learning et les mathématiques appliquées.}
+\end{center}
+
+\vspace{-2pt}
+
+%% === FORMATION ===
+\section{Formation}
+
+\cvitem{CPE Lyon -- Filière ETI (Électronique, Télécommunications, Informatique)}{2025--2028}{Électronique, automatique, traitement du signal, traitement et synthèse d'image, physique des semi-conducteurs, mathématiques appliquées\ldots}
+
+\cvitem{Licence 3 de Mathématiques -- Université Claude Bernard Lyon 1}{2025--2026}{Double cursus. Théorie de la mesure, topologie, analyse fonctionnelle, analyse complexe, probabilités\ldots}
+
+\cvitemshort{Classes Préparatoires PCSI/PSI -- Institution des Chartreux, Lyon}{2023--2025}
+
+\cvitemshort{Baccalauréat scientifique -- Lycée Claude Bernard, Villefranche-sur-Saône}{2022}
+
+%% === PROJETS ===
+\section{Projets}
+
+\cvitem{Travail encadré -- \textbf{réseaux de neurones} et \textbf{ODE}}{2025 -- en cours}{Initiation aux \textbf{MLP} et \textbf{perceptrons}, encadré par un doctorant au laboratoire FEMTO-ST. Exploration des liens entre \textbf{réseaux de neurones} et résolution d'\textbf{équations différentielles}. Python, NumPy, PyTorch (initiation).}
+
+\cvitem{\textbf{Moindres carrés} et \textbf{pseudo-inverse de Moore-Penrose}}{2026}{Étude personnelle. \textbf{Équations normales}, \textbf{SVD}, régularisation de Tikhonov. Applications à la régression et reconstruction d'images.}
+
+\cvitem{\textbf{Descente de gradient} -- étude personnelle}{2025}{Étude mathématique et implémentation de l'algorithme d'\textbf{optimisation}. Python, NumPy, Matplotlib, PyTorch (initiation). Travail partagé sur LinkedIn.}
+
+\cvitem{Classification automatique de voyelles par \textbf{analyse spectrale}}{2025}{Reconnaissance des voyelles françaises par extraction \textbf{FFT} (fondamentale + harmoniques) et classification \textbf{k-NN}. Précision : 95--100\%. Python, NumPy, SciPy. Travail partagé sur LinkedIn.}
+
+\cvitem{Site web d'agence de voyage}{2025}{Projet scolaire. Développement \textbf{front-end} avec \textbf{HTML}, \textbf{CSS}, \textbf{JavaScript}.}
+
+\cvitem{TIPE -- Optimisation des rendements \textbf{photovoltaïques}}{2024--2025}{Étude théorique et expérimentale sur les cellules \textbf{photovoltaïques} par modification de la structure des \textbf{semi-conducteurs}. Prototype, mesures en laboratoire, \textbf{analyse spectrale}.}
+
+%% === EXPÉRIENCES ===
+\section{Expérience professionnelle}
+
+\cvitem{Stagiaire Machine Learning \& Signal -- AMAH (mission chez Legrand), Lyon}{Juil.--Sept.~2026}{Structuration et exploitation de flux de données issus de systèmes connectés. Traitement du signal, machine learning et modélisation mathématique appliqués à l'environnement industriel.}
+
+\cvitem{Enseignant particulier -- Acadomia}{2025 -- aujourd'hui}{Accompagnement en mathématiques et physique-chimie pour élèves du secondaire et du supérieur (CPGE, L1/L2).}
+
+\cvitemshort{Superviseur d'étage -- CGR Cinémas, Villefranche-sur-Saône}{2024 -- aujourd'hui}
+
+%% === COMPÉTENCES ===
+\section{Compétences techniques}
+
+\noindent\textbf{Langages :} Python, C++, MATLAB, SQL, HTML/CSS, JavaScript (bases), Linux, \LaTeX, VHDL, Assembleur 8051\\[3pt]
+\textbf{Bibliothèques Python :} NumPy, SciPy, OpenCV, Matplotlib, Pandas, Plotly Express ; PyTorch (débutant)\\[3pt]
+\textbf{Outils :} VS Code, Jupyter Notebook, MATLAB/Simulink, Arduino IDE, Keil µVision, Git, \LaTeX, LTSpice, Quartus, SolidWorks, Creo\\[3pt]
+\textbf{Langues :} Français (natif), Arabe (natif), Anglais (B2--C1), Espagnol (B2)
+
+%% === CERTIFICATIONS ===
+\section{Certifications}
+
+\noindent Diplôme d'Instructeur Fédéral (DIF) -- FFTDA (2024) \quad|\quad Diplôme d'Entraîneur (DAC) -- Min. Sports (2022) \quad|\quad PSC1 (2022)
+
+%% === CENTRES D'INTÉRÊT ===
+\section{Centres d'intérêt}
+
+\noindent Passionné par les mathématiques appliquées et le machine learning. Vulgarisation scientifique, veille technologique. Instructeur fédéral de taekwondo (ex-sportif de haut niveau), j'encadre des groupes depuis 2024.
+
+\end{document}

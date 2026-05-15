@@ -1,0 +1,192 @@
+\documentclass[11pt,a4paper]{article}
+
+%% ============================================
+%% CV - Daoud Hechaichi - VERSION CANVA-STYLE
+%% Sidebar coloree + look graphique
+%% ============================================
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[a4paper, margin=0pt]{geometry}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{fontawesome5}
+\usepackage{hyperref}
+\usepackage{helvet}
+\usepackage{enumitem}
+\renewcommand{\familydefault}{\sfdefault}
+\setlength{\parindent}{0pt}
+
+%% --- COULEURS ---
+\definecolor{darkbleu}{HTML}{1B2A4A}      % Sidebar bg
+\definecolor{accent}{HTML}{F59E0B}        % Accent (orange dore)
+\definecolor{accent2}{HTML}{60A5FA}       % Accent secondaire (bleu clair)
+\definecolor{textmain}{HTML}{1F2937}      % Texte principal
+\definecolor{textmuted}{HTML}{6B7280}     % Texte secondaire
+\definecolor{sectionblue}{HTML}{1B2A4A}   % Titres de section
+\definecolor{sidebartxt}{HTML}{E5E7EB}    % Texte sidebar
+\definecolor{barlight}{HTML}{374B78}      % Barre vide
+\definecolor{baraccent}{HTML}{F59E0B}     % Barre pleine
+
+\hypersetup{colorlinks=true, linkcolor=accent, urlcolor=sidebartxt}
+
+\pagestyle{empty}
+
+%% --- COMMANDES SIDEBAR ---
+\newcommand{\sectionside}[2]{%
+  \vspace{5pt}%
+  {\normalsize\bfseries\color{accent}\faIcon{#1}\hspace{6pt}#2}\\[1pt]%
+  \textcolor{accent}{\rule{0.6\linewidth}{1pt}}\\[2pt]%
+}
+
+\newcommand{\contactline}[2]{%
+  \makebox[0.7cm][l]{\color{accent}\faIcon{#1}}\color{sidebartxt}\small #2\\[3pt]%
+}
+
+\newcommand{\skillbar}[2]{%
+  \color{sidebartxt}\small #1\hfill\\[-2pt]%
+  \begin{tikzpicture}
+    \fill[barlight, rounded corners=1pt] (0,0) rectangle (5.4,0.12);
+    \fill[baraccent, rounded corners=1pt] (0,0) rectangle (#2*5.4/100,0.12);
+  \end{tikzpicture}\\[1pt]%
+}
+
+\newcommand{\langitem}[2]{%
+  \makebox[1.6cm][l]{\color{sidebartxt}\small\bfseries #1}\color{accent}\small\itshape #2\\[3pt]%
+}
+
+%% --- COMMANDES MAIN ---
+\newcommand{\sectionmain}[2]{%
+  \vspace{6pt}%
+  {\large\bfseries\color{sectionblue}\faIcon{#1}\hspace{6pt}#2}\\[-3pt]%
+  \textcolor{sectionblue}{\rule{\linewidth}{1pt}}\\[3pt]%
+}
+
+\newcommand{\xpitem}[4]{%
+  \textbf{\color{textmain}#1} \hfill \color{accent}\small\itshape #2\\
+  \color{accent2}\small\itshape #3\\[1pt]
+  \color{textmuted}\small #4\\[4pt]%
+}
+
+\newcommand{\xpshort}[3]{%
+  \textbf{\color{textmain}#1} \hfill \color{accent}\small\itshape #2\\
+  \color{accent2}\small\itshape #3\\[4pt]%
+}
+
+\newcommand{\projitem}[2]{%
+  \color{accent}\faIcon{angle-right}\hspace{2pt}\textbf{\color{textmain}\small #1} \color{textmuted}\small -- #2\\[3pt]%
+}
+
+%% ============================================
+\begin{document}
+
+%% === FOND SIDEBAR ===
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[darkbleu] (current page.north west) rectangle ([xshift=7.2cm]current page.south west);
+\end{tikzpicture}
+
+%% === LAYOUT 2 COLONNES ===
+\noindent
+\begin{minipage}[t]{7.2cm}
+\vspace{0.6cm}
+\hspace{0.6cm}%
+\begin{minipage}[t]{6cm}
+
+%% --- PHOTO ---
+\begin{center}
+\begin{tikzpicture}
+  \clip (0,0) circle (1.85cm);
+  \node at (0,0) {\includegraphics[width=3.7cm]{IMG_0955.jpeg}};
+  \draw[accent, line width=1.5pt] (0,0) circle (1.85cm);
+\end{tikzpicture}
+\end{center}
+
+\vspace{2pt}
+
+%% --- NOM SIDEBAR ---
+\begin{center}
+{\large\bfseries\color{sidebartxt}DAOUD}\\[1pt]
+{\large\bfseries\color{accent}HECHAÏCHI}\\[2pt]
+{\color{sidebartxt}\footnotesize\itshape Élève-ingénieur ETI}
+\end{center}
+
+%% --- CONTACT ---
+\sectionside{address-card}{CONTACT}
+\contactline{envelope}{daoudhe@icloud.com}
+\contactline{map-marker-alt}{Lyon, France}
+\contactline{linkedin}{\href{https://linkedin.com/in/daoud-he}{linkedin.com/in/daoud-he}}
+\contactline{globe}{\href{https://daoud-hechaichi-cv.vercel.app}{daoud-hechaichi-cv.vercel.app}}
+
+%% --- LANGUES ---
+\sectionside{language}{LANGUES}
+\langitem{Français}{Natif}
+\langitem{Arabe}{Natif}
+\langitem{Anglais}{B2--C1}
+\langitem{Espagnol}{B2}
+
+%% --- COMPETENCES ---
+\sectionside{code}{COMPÉTENCES}
+\skillbar{Python (calc. sci.)}{90}
+\skillbar{LaTeX}{85}
+\skillbar{HTML / CSS / JS}{70}
+\skillbar{MATLAB / Simulink}{55}
+\skillbar{SQL}{50}
+\skillbar{Assembleur 8051 / C++}{40}
+
+%% --- LIBS / OUTILS ---
+\sectionside{cubes}{OUTILS \& LIBS}
+{\color{sidebartxt}\footnotesize NumPy $\cdot$ SciPy $\cdot$ OpenCV $\cdot$ Matplotlib $\cdot$ Pandas $\cdot$ Plotly $\cdot$ PyTorch \\[2pt] VS Code $\cdot$ Jupyter $\cdot$ Git $\cdot$ Keil $\mu$Vision $\cdot$ Arduino IDE $\cdot$ LTSpice $\cdot$ Quartus $\cdot$ SolidWorks $\cdot$ Creo}
+
+%% --- CERTIFS ---
+\sectionside{certificate}{CERTIFICATIONS}
+{\color{sidebartxt}\footnotesize\textbf{DIF} -- FFTDA (2024) \\ \textbf{DAC} -- Min.~Sports (2022) \\ \textbf{PSC1} (2022)}
+
+\end{minipage}
+\end{minipage}%
+%% === COLONNE PRINCIPALE ===
+\begin{minipage}[t]{13.5cm}
+\vspace{0.6cm}
+\hspace{0.6cm}%
+\begin{minipage}[t]{12.2cm}
+
+%% --- HEADER ---
+{\Huge\bfseries\color{textmain}Daoud \color{accent}HECHAÏCHI}\\[2pt]
+{\large\color{textmuted}\itshape Élève-ingénieur · Signal · Machine Learning · Mathématiques}\\[8pt]
+
+%% --- PROFIL ---
+\sectionmain{user}{PROFIL}
+\color{textmuted}\small Élève-ingénieur en double cursus \textbf{\color{textmain}CPE Lyon ETI} + \textbf{\color{textmain}Licence 3 Mathématiques} (Université Claude Bernard Lyon 1). Passionné par le traitement du signal, le machine learning et les mathématiques appliquées.
+\\[3pt]
+
+%% --- FORMATION ---
+\sectionmain{graduation-cap}{FORMATION}
+\xpitem{CPE Lyon -- Filière ETI}{2025--2028}{Électronique, Télécommunications, Informatique}{Électronique, automatique, traitement du signal, traitement et synthèse d'image, semi-conducteurs, mathématiques appliquées\ldots}
+
+\xpitem{Licence 3 de Mathématiques}{2025--2026}{Université Claude Bernard Lyon 1 -- Double cursus}{Théorie de la mesure, topologie, analyse fonctionnelle, analyse complexe, probabilités\ldots}
+
+\xpshort{Classes Préparatoires PCSI / PSI}{2023--2025}{Institution des Chartreux, Lyon}
+
+%% --- EXPERIENCE ---
+\sectionmain{briefcase}{EXPÉRIENCE PROFESSIONNELLE}
+\xpitem{Stagiaire Machine Learning \& Signal}{Juil.--Sept.~2026}{AMAH (mission chez Legrand), Lyon}{Structuration et exploitation de flux de données issus de systèmes connectés. Traitement du signal, machine learning et modélisation mathématique appliqués à l'environnement industriel.}
+
+\xpitem{Enseignant particulier}{2025 -- aujourd'hui}{Acadomia}{Mathématiques et physique-chimie pour élèves du secondaire et du supérieur (CPGE, L1/L2).}
+
+\xpshort{Superviseur d'étage}{2024 -- auj.}{CGR Cinémas, Villefranche-sur-Saône}
+
+%% --- PROJETS ---
+\sectionmain{lightbulb}{PROJETS}
+\projitem{Réseaux de neurones \& ODE -- FEMTO-ST}{MLP et perceptrons, liens NN--équations différentielles (Python, NumPy, PyTorch).}
+\projitem{Moindres carrés \& Moore-Penrose (2026)}{SVD, régularisation de Tikhonov. Régression et reconstruction d'images.}
+\projitem{Classification de voyelles par FFT \& k-NN}{Précision 95--100\%. Python, NumPy, SciPy.}
+\projitem{Descente de gradient (2025)}{Étude maths + implémentation. Travail partagé sur LinkedIn.}
+\projitem{TIPE -- Rendements photovoltaïques}{Optimisation cellules par modification semi-conducteurs. Mesures + analyse spectrale.}
+
+\vspace{4pt}
+{\small\color{textmuted}\itshape Instructeur fédéral de taekwondo (FFTDA, ex-sportif de haut niveau).}
+
+\end{minipage}
+\end{minipage}
+
+\end{document}

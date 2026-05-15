@@ -1,0 +1,121 @@
+\documentclass[11pt,a4paper]{article}
+
+%% ============================================
+%% CV - Daoud Hechaïchi (English version)
+%% ============================================
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{geometry}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{enumitem}
+%% --- MARGINS ---
+\geometry{left=1.2cm, right=1.2cm, top=0.7cm, bottom=0.6cm}
+
+%% --- COLOURS ---
+\definecolor{bleu}{HTML}{003366}
+\definecolor{gris}{HTML}{555555}
+\definecolor{grisClair}{HTML}{888888}
+
+%% --- SECTION STYLE ---
+\titleformat{\section}{\large\bfseries\color{bleu}}{}{0em}{}[\color{bleu}\titlerule]
+\titlespacing{\section}{0pt}{4pt}{2pt}
+
+%% --- LINKS ---
+\hypersetup{
+    colorlinks=true,
+    linkcolor=bleu,
+    urlcolor=bleu,
+}
+
+%% --- CUSTOM COMMANDS ---
+\newcommand{\cvitem}[3]{%
+    \noindent\textbf{#1} \hfill \textcolor{grisClair}{\textit{#2}}\\
+    \textcolor{gris}{#3}\par\vspace{1.5pt}%
+}
+
+\newcommand{\cvitemshort}[2]{%
+    \noindent\textbf{#1} \hfill \textcolor{grisClair}{\textit{#2}}\par\vspace{1.5pt}%
+}
+
+%% --- NO PAGE NUMBERS ---
+\pagestyle{empty}
+
+\begin{document}
+
+%% === HEADER ===
+\begin{center}
+    {\LARGE\bfseries\textcolor{bleu}{Daoud HECHAÏCHI}}\\[6pt]
+    {\small
+    daoudhe@icloud.com \quad|\quad
+    Lyon, France
+    }\\[3pt]
+    {\small \href{https://www.linkedin.com/in/daoud-he/}{linkedin.com/in/daoud-he} \quad|\quad \href{https://daoud-hechaichi-cv.vercel.app}{daoud-hechaichi-cv.vercel.app}}
+\end{center}
+
+\vspace{-2pt}
+
+%% === TAGLINE ===
+\begin{center}
+\textit{Engineering student in a dual programme: CPE Lyon ETI track + BSc Year 3 in Mathematics (Université Claude Bernard Lyon 1). Passionate about signal processing, machine learning and applied mathematics.}
+\end{center}
+
+\vspace{-2pt}
+
+%% === EDUCATION ===
+\section{Education}
+
+\cvitem{CPE Lyon -- ETI Track (Electronics, Telecommunications, Computer Science)}{2025--2028}{Electronics, control systems, signal processing, image processing and synthesis, semiconductor physics, applied mathematics\ldots}
+
+\cvitem{BSc Year 3 in Mathematics -- Université Claude Bernard Lyon 1}{2025--2026}{Dual enrolment. Measure theory, topology, functional analysis, complex analysis, probability\ldots}
+
+\cvitemshort{Classe Préparatoire PCSI/PSI -- Institution des Chartreux, Lyon}{2023--2025}
+
+\cvitemshort{Scientific Baccalauréat -- Lycée Claude Bernard, Villefranche-sur-Saône}{2022}
+
+%% === PROJECTS ===
+\section{Projects}
+
+\cvitem{Supervised research project -- \textbf{Neural networks} and \textbf{ODEs}}{2025 -- ongoing}{Introduction to \textbf{MLPs} and \textbf{perceptrons}, supervised by a PhD student at FEMTO-ST laboratory. Exploration of the links between \textbf{neural networks} and \textbf{differential equation} solving. Python, NumPy, PyTorch (beginner).}
+
+\cvitem{\textbf{Least Squares} and \textbf{Moore-Penrose Pseudoinverse}}{2026}{Personal study. \textbf{Normal equations}, \textbf{SVD}, Tikhonov regularisation. Applications to regression and image reconstruction.}
+
+\cvitem{\textbf{Gradient Descent} -- personal study}{2025}{Mathematical study and implementation of the \textbf{optimisation} algorithm. Python, NumPy, Matplotlib, PyTorch (beginner). Work shared on LinkedIn.}
+
+\cvitem{Automatic vowel classification via \textbf{spectral analysis}}{2025}{Recognition of French vowels through \textbf{FFT} extraction (fundamental + harmonics) and \textbf{k-NN} classification. Accuracy: 95--100\%. Python, NumPy, SciPy. Work shared on LinkedIn.}
+
+\cvitem{Travel agency website}{2025}{School project. \textbf{Front-end} development with \textbf{HTML}, \textbf{CSS}, \textbf{JavaScript}.}
+
+\cvitem{TIPE -- Optimisation of \textbf{photovoltaic} yields}{2024--2025}{Theoretical and experimental study of \textbf{photovoltaic} cells through \textbf{semiconductor} structure modification. Prototype, laboratory measurements, \textbf{spectral analysis}.}
+
+%% === EXPERIENCE ===
+\section{Work Experience}
+
+\cvitem{Machine Learning \& Signal Intern -- AMAH (mission at Legrand), Lyon}{July--September 2026}{Structuring and analysis of data from connected systems. Signal processing, machine learning and mathematical modelling in an industrial context.}
+
+\cvitem{Private Tutor -- Acadomia}{2025 -- present}{Tutoring in mathematics and physics-chemistry for secondary and higher education students (CPGE, Year 1/2).}
+
+\cvitemshort{Floor Supervisor -- CGR Cinemas, Villefranche-sur-Saône}{2024 -- present}
+
+%% === SKILLS ===
+\section{Technical Skills}
+
+\noindent\textbf{Languages:} Python, C++, MATLAB, SQL, HTML/CSS, JavaScript (basics), Linux, \LaTeX, VHDL, 8051 Assembly\\[3pt]
+\textbf{Python libraries:} NumPy, SciPy, OpenCV, Matplotlib, Pandas, Plotly Express; PyTorch (beginner)\\[3pt]
+\textbf{Tools:} VS Code, Jupyter Notebook, MATLAB/Simulink, Arduino IDE, Keil µVision, Git, \LaTeX, LTSpice, Quartus, SolidWorks, Creo\\[3pt]
+\textbf{Languages:} French (native), Arabic (native), English (B2--C1), Spanish (B2)
+
+%% === CERTIFICATIONS ===
+\section{Certifications}
+
+\noindent Federal Instructor Diploma (DIF) -- FFTDA (2024) \quad|\quad Coaching Diploma (DAC) -- Ministry of Sports (2022) \quad|\quad First Aid Certificate PSC1 (2022)
+
+%% === INTERESTS ===
+\section{Interests}
+
+\noindent Passionate about applied mathematics and machine learning. Scientific outreach and technology monitoring. Federal taekwondo instructor (former high-level athlete), coaching groups since 2024.
+
+\end{document}
