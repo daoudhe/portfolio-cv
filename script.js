@@ -111,21 +111,6 @@ document.querySelectorAll(
     revealObserver.observe(el);
 });
 
-// --- Skill bar animation ---
-const skillObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.querySelectorAll('.skill-fill').forEach(bar => {
-                bar.classList.add('animate');
-            });
-        }
-    });
-}, { threshold: 0.3 });
-
-document.querySelectorAll('.skill-group').forEach(group => {
-    skillObserver.observe(group);
-});
-
 // --- Project filters ---
 const filterBtns = document.querySelectorAll('.filter-btn');
 const projectCards = document.querySelectorAll('.project-card');
