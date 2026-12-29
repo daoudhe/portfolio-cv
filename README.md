@@ -17,6 +17,8 @@ cv/                                CV en LaTeX (français, anglais, et une versi
 *.pdf                              rapports liés depuis les cartes projets
 ```
 
+Le CV en PDF et la fiche du stage, liés depuis le site, ne sont pas dans ce dépôt.
+
 ## En local
 
 Pas d'étape de build, il suffit d'ouvrir `index.html` dans un navigateur, ou de lancer un petit serveur :
